@@ -4,6 +4,10 @@ Welcome to the icloud_photos_downloader wiki!
 
 Here we collect answers to various things that you might encounter while using icloudpd.
 
+### Is it possible to have spaces/blanks in your password?
+
+Yes, it is possible. You must escape the spaces on the command line, p.e. -p `"my s3cret Password"`.
+
 ### How to use the folder structure option? #131
 
 The option `--folder-structure` uses a standard [Python string formatting functions](https://docs.python.org/3/library/string.html#string-formatting and references a datetime.datetime object for the corresponding photo like `datetime.datetime(2020, 10, 30, 11, 18, 26, 244000, tzinfo=<DstTzInfo 'Europe/Berlin' CET+1:00:00 STD>)` as input.
