@@ -1,5 +1,3 @@
-# FAQ - Frequently asked questions
-
 Here we collect answers to various things that you might encounter while using icloudpd.
 
 ## Is it possible to have spaces/blanks in your password?
