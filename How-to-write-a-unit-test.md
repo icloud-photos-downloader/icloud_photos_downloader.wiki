@@ -17,7 +17,7 @@ The process is mostly like this (assuming we're talking about a bug fix here...)
    1. Don't use private photos!
    1. keep the dataset small (p.e. using `--recent`)
    1. Remove your personal information from the cached REST-response (Name, email adresses)
-1. Go back to the previous step and verify again that you followed the recommendations! Then you can start addind tests.
+1. Go back to the previous step and verify again that you followed the recommendations! Then you can start adding tests.
 
 Refer to the existing tests for inspiration. A very simple test to to understand the basic idea might be the test for the listing of albums option in `tests/test_listing_albums.py`.
 
